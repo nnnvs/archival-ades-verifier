@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name N. V. Sharma
+# observers
+! name G. Medina
+! name D. J. James
+! name G. Rudnick
+! name D. Lang
+! name R. Zhou
+! name A. Walker
+! name L. Aldoroty
+! name T. Cabrera
+# measurers
+! name N. V. Sharma
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# software
+! astrometry Custom quadratic Gaia DR3 WCS pipeline
+! photometry Custom Gaia DR3 Riello2021 aperture pipeline
+# comment
+! line Archival DECam (W84) precovery of 2026 EO139; quadratic Gaia DR3 WCS.
+! line Photometry calibrated via Riello+2021 Gaia DR3 stars; cross-band DR10 blank sky verified.
+provID|stn|mode|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|notes|remarks
+2026 EO139|W84|CCD|2015-03-14T03:05:43.88Z|153.155821|+2.677455|0.091|0.091|Gaia3|23.63|0.24|r|Gaia3||DECam S24 86s LOO=0.014as
+2026 EO139|W84|CCD|2016-01-12T07:50:08.41Z|155.208507|+1.136146|0.091|0.091|Gaia3|23.54|0.19|r|Gaia3||DECam N10 125s LOO=0.011as
+2026 EO139|W84|CCD|2017-03-01T04:03:18.76Z|155.305455|-0.059963|0.091|0.091|Gaia3|23.11|0.16|r|Gaia3||DECam S2 66s LOO=0.011as
+2026 EO139|W84|CCD|2023-01-21T07:43:50.63Z|161.984051|-8.419953|0.091|0.091|Gaia3|23.89|0.25|r|Gaia3||DECam N31 70s LOO=0.016as

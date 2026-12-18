@@ -1,0 +1,141 @@
+{
+  "designation": "2026 EO139",
+  "description": "Public MPC discovery astrometry + audited archival DECam (W84) precovery observations of 2026 EO139.",
+  "observations": [
+    {
+      "obsTime": "2015-03-14T03:05:43.88Z",
+      "ra": 153.155821,
+      "dec": 2.677455,
+      "stn": "W84",
+      "sig": 0.091,
+      "opp": "2015_W84_archival",
+      "source": "archival_W84_DECam"
+    },
+    {
+      "obsTime": "2016-01-12T07:50:08.41Z",
+      "ra": 155.208507,
+      "dec": 1.136146,
+      "stn": "W84",
+      "sig": 0.091,
+      "opp": "2016_W84_archival",
+      "source": "archival_W84_DECam"
+    },
+    {
+      "obsTime": "2017-03-01T04:03:18.76Z",
+      "ra": 155.305455,
+      "dec": -0.059963,
+      "stn": "W84",
+      "sig": 0.091,
+      "opp": "2017_W84_archival",
+      "source": "archival_W84_DECam"
+    },
+    {
+      "obsTime": "2023-01-21T07:43:50.63Z",
+      "ra": 161.984051,
+      "dec": -8.419953,
+      "stn": "W84",
+      "sig": 0.091,
+      "opp": "2023_W84_archival",
+      "source": "archival_W84_DECam"
+    },
+    {
+      "obsTime": "2026-03-07T06:24:40.196Z",
+      "ra": 164.303792,
+      "dec": -12.5370671,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-03-09T04:52:59.243Z",
+      "ra": 164.264755,
+      "dec": -12.5264786,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-04-10T03:15:30.582Z",
+      "ra": 163.6801431,
+      "dec": -12.3027553,
+      "stn": "X05",
+      "sig": 0.1148,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-04-10T04:09:51.709Z",
+      "ra": 163.6795212,
+      "dec": -12.3024423,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-04-13T02:37:11.574Z",
+      "ra": 163.6354205,
+      "dec": -12.2792668,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-04-22T02:44:04.292Z",
+      "ra": 163.5146429,
+      "dec": -12.2083947,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-04-24T03:45:40.835Z",
+      "ra": 163.4905668,
+      "dec": -12.1925973,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-05-02T02:37:38.147Z",
+      "ra": 163.4095212,
+      "dec": -12.1326462,
+      "stn": "X05",
+      "sig": 0.126,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-05-12T02:09:31.888Z",
+      "ra": 163.3378715,
+      "dec": -12.0631044,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-05-12T02:45:32.671Z",
+      "ra": 163.3377708,
+      "dec": -12.0629184,
+      "stn": "X05",
+      "sig": 0.1,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    },
+    {
+      "obsTime": "2026-05-20T01:28:40.159Z",
+      "ra": 163.3063826,
+      "dec": -12.013989,
+      "stn": "X05",
+      "sig": 0.1372,
+      "opp": "2026_X05",
+      "source": "MPC_public"
+    }
+  ]
+}

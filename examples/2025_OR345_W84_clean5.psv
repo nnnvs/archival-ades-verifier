@@ -1,0 +1,38 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory-DECam
+# submitter
+! name N. V. Sharma
+# observers
+! name F. Beutler
+! name C. Lidman
+! name A. Palmese
+! name L. Aldoroty
+! name G. Narayan
+! name S. Sharief
+! name A. Wasserman
+! name D. Brout
+# measurers
+! name N. V. Sharma
+# telescope
+! name Victor M. Blanco 4-m Telescope
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+! pixelScale 0.263
+# software
+! astrometry Custom Gaia DR3 PM-propagated quadratic WCS + 2D Gaussian PSF
+! photometry Local-sky aperture photometry calibrated to Gaia DR3 (Riello+2021 V)
+# comment
+! line Archival DECam (W84) precovery of 2025 OR345 from NOIRLab InstCal CCDs.
+! line NOIRLab programs: 2014B-0404, 2022A-388025, 2022B-297190.
+! line 4-opp 3-facility ETNO lock (2018+2022+2023 W84 + 2023 T09 + 2025 X05, a=107.25 AU).
+! line Newly measured archival W84 pixels only (excludes prior MPC/ITF observations).
+permID |provID     |trkSub |mode|stn|obsTime                |ra         |dec        |rmsRA |rmsDec|astCat|mag  |rmsMag|band|photCat|photAp|logSNR|notes|remarks
+       |2025 OR345 |       |CCD |W84|2018-09-14T03:21:01.18Z|340.9588706| -2.0881118| 0.100| 0.100|Gaia3 |23.70|  0.22|V   |Gaia3  |  1.05| 0.710|     |DECam exp=773258 ccd=S25 filt=r expt=42s prop=2014B-0404 SNR=5.13
+       |2025 OR345 |       |CCD |W84|2022-08-25T06:25:25.55Z|348.0256823| +0.0545304| 0.047| 0.047|Gaia3 |23.59|  0.14|V   |Gaia3  |  1.05| 0.923|     |DECam exp=1125147 ccd=S4 filt=r expt=70s prop=2022A-388025 SNR=8.38
+       |2025 OR345 |       |CCD |W84|2022-08-29T04:35:43.05Z|347.9546561| +0.0242810| 0.082| 0.082|Gaia3 |23.88|  0.20|V   |Gaia3  |  1.05| 0.749|     |DECam exp=1126673 ccd=S4 filt=r expt=70s prop=2022B-297190 SNR=5.61
+       |2025 OR345 |       |CCD |W84|2022-10-14T02:41:42.54Z|347.1426915| -0.3656327| 0.047| 0.047|Gaia3 |23.33|  0.15|V   |Gaia3  |  1.05| 0.893|     |DECam exp=1141143 ccd=N17 filt=r expt=70s prop=2022B-297190 SNR=7.81
+       |2025 OR345 |       |CCD |W84|2023-07-26T07:45:10.61Z|350.2467224| +0.7563618| 0.078| 0.078|Gaia3 |23.91|  0.22|V   |Gaia3  |  1.05| 0.705|     |DECam exp=1224930 ccd=S27 filt=r expt=70s prop=2022B-297190 SNR=5.07

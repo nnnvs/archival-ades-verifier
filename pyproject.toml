@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archival-ades-verifier"
+version = "0.1.0"
+description = "Reproducible Stage 0-3 verifier for IAU Minor Planet Center archival ADES 2022 astrometry submissions."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Nikhil Vinay Sharma" },
+]
+keywords = [
+    "astronomy",
+    "astrometry",
+    "minor-planet-center",
+    "ades",
+    "solar-system",
+    "precovery",
+    "orbit-determination",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = []
+
+[project.optional-dependencies]
+fits = [
+    "numpy>=1.24",
+    "astropy>=5.3",
+    "scipy>=1.10",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+ades-archcheck = "archcheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nnnvs/archival-ades-verifier"
+Repository = "https://github.com/nnnvs/archival-ades-verifier"
+Issues = "https://github.com/nnnvs/archival-ades-verifier/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
